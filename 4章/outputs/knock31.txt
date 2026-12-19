@@ -1,0 +1,31 @@
+Collecting mecab-python3
+  Downloading mecab_python3-1.0.12-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.5 kB)
+Collecting unidic-lite
+  Downloading unidic-lite-1.0.8.tar.gz (47.4 MB)
+[2K     [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m47.4/47.4 MB[0m [31m228.8 MB/s[0m  [33m0:00:00[0m
+[?25h  Installing build dependencies ... [?25l[?25hdone
+  Getting requirements to build wheel ... [?25l[?25hdone
+  Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+Downloading mecab_python3-1.0.12-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (591 kB)
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m591.3/591.3 kB[0m [31m442.4 MB/s[0m  [33m0:00:00[0m
+[?25hBuilding wheels for collected packages: unidic-lite
+  Building wheel for unidic-lite (pyproject.toml) ... [?25l[?25hdone
+  Created wheel for unidic-lite: filename=unidic_lite-1.0.8-py3-none-any.whl size=47658911 sha256=995b6e0485cbc2d4821c6432e53c04b265e3a6810d3c170139d978c79259d5c3
+  Stored in directory: /tmp/pip-ephem-wheel-cache-c6wofncb/wheels/93/40/f2/23f8a0da599c4174200d54d0b933aedc464a12f1061e4aabba
+Successfully built unidic-lite
+Installing collected packages: unidic-lite, mecab-python3
+[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m2/2[0m [mecab-python3]
+[1A[2KSuccessfully installed mecab-python3-1.0.12 unidic-lite-1.0.8
+
+し 為る
+除か 除く
+なら 成る
+し 為る
+わから 分かる
+ある 有る
+吹き 吹く
+遊ん 遊ぶ
+暮し 暮らす
+来 来る
+対し 対する
+あっ 有る
