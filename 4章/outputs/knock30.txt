@@ -1,11 +1,3 @@
-Collecting mecab-python3
-  Downloading mecab_python3-1.0.12-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.5 kB)
-Requirement already satisfied: unidic-lite in /usr/local/lib/python3.13/dist-packages (1.0.8)
-Downloading mecab_python3-1.0.12-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (591 kB)
-[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m591.3/591.3 kB[0m [31m8.8 MB/s[0m  [33m0:00:00[0m
-[?25hInstalling collected packages: mecab-python3
-Successfully installed mecab-python3-1.0.12
-
 し
 除か
 なら
